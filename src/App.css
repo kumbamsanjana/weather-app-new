@@ -1,0 +1,32 @@
+.card {
+  max-width: 420px;
+  margin: 48px auto;
+  padding: 24px;
+  background: white;
+  border-top: 8px solid #2563a8;
+}
+
+form {
+  display: flex;
+  gap: 8px;
+}
+
+input {
+  flex: 1;
+  min-width: 0;
+  padding: 10px;
+  font-size: 1rem;
+}
+
+button {
+  padding: 8px 16px;
+  border: none;
+  background: #2563a8;
+  color: white;
+  cursor: pointer;
+}
+
+.temp {
+  font-size: 4rem;
+  margin: 0;
+}
